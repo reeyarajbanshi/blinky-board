@@ -15,8 +15,11 @@ PCB Schematics Screenshot:
 
 BOM:
 ___________________
-| JLCPCB | $3.30
+| JLCPCB | $2.00
+| Shipping | $3.30
 ___________________
-Total: $3.30
+Total: $5.30
+
+<img width="381" height="325" alt="image" src="https://github.com/user-attachments/assets/4e0b94c9-ebc1-4412-b6b4-70204f13e9f7" />
 
 <img width="1387" height="336" alt="image" src="https://github.com/user-attachments/assets/bb16996c-0f28-489c-a13d-53d069e51a80" />
